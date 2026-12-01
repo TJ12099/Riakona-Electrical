@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --color-brand: #f39125;
+  --color-brand-hover: #ffab4d;
+  --color-navy: #00407e;
+  --color-navy-hover: #00529e;
+  --color-ink: #0b131e;
+  --color-deep: #070c14;
+  --color-panel: #111d2e;
+  --color-mist: #e7f2fb;
+  --color-wash: #f4f9fd;
+  --color-line: #c5d7ea;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+section {
+  scroll-margin-top: 7rem;
+}
+
+.hero-grid {
+  background-color: #f4f9fd;
+  background-image:
+    linear-gradient(to right, rgba(0, 64, 126, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 64, 126, 0.1) 1px, transparent 1px),
+    radial-gradient(ellipse at 75% 40%, rgba(0, 64, 126, 0.22), transparent 58%);
+  background-size: 52px 52px, 52px 52px, 100% 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+.review-scroll {
+  scrollbar-width: none;
+}
+
+.review-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.dark {
+  color-scheme: dark;
+  background-color: #071018;
+}
+
+.dark .hero-grid {
+  background-color: #071018;
+  background-image:
+    linear-gradient(to right, rgba(140, 186, 230, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(140, 186, 230, 0.12) 1px, transparent 1px),
+    radial-gradient(ellipse at 75% 40%, rgba(0, 82, 158, 0.5), transparent 58%);
+}
+
+.dark .bg-wash {
+  background-color: #071018;
+}
+
+.dark .bg-mist {
+  background-color: #0c1826;
+}
+
+.dark .bg-white {
+  background-color: #132236;
+}
+
+.dark .bg-white\/95 {
+  background-color: rgb(19 34 54 / 0.95);
+}
+
+.dark .keep-light {
+  background-color: #fff;
+}
+
+.dark .bg-slate-100 {
+  background-color: #1a2c42;
+}
+
+.dark .focus\:bg-white:focus {
+  background-color: #21364e;
+}
+
+.dark .hover\:bg-slate-50:hover,
+.dark .hover\:bg-slate-100:hover {
+  background-color: #1a2c42;
+}
+
+.dark .bg-\[\#e7f2fb\],
+.dark .hover\:bg-\[\#e7f2fb\]:hover {
+  background-color: #1c3d62;
+}
+
+.dark .peer:checked ~ span {
+  background-color: #1b446e;
+}
+
+.dark .text-navy {
+  color: #e8f2fb;
+}
+
+.dark .text-slate-800 {
+  color: #d5e4f2;
+}
+
+.dark .text-slate-700 {
+  color: #c5d6e8;
+}
+
+.dark .text-slate-600 {
+  color: #b7c9db;
+}
+
+.dark .text-slate-500,
+.dark .text-slate-400,
+.dark .placeholder\:text-slate-400::placeholder {
+  color: #8ea6bf;
+}
+
+.dark .border-line,
+.dark .border-slate-200,
+.dark .border-slate-300 {
+  border-color: #2a4666;
+}
+
+.dark .ring-slate-200 {
+  --tw-ring-color: #2a4666;
+}
