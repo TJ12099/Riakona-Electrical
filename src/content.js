@@ -78,11 +78,13 @@ export const filters = [
   { id: "compliance", label: "Compliance & Contracting" },
 ];
 
+const base = import.meta.env.BASE_URL;
+
 export const photos = [
-  { src: "/photos/panel.jpg", alt: "Electrician testing connections inside a distribution board" },
-  { src: "/photos/cabinet.jpg", alt: "Work inside an open electrical cabinet" },
-  { src: "/photos/solar.jpg", alt: "Solar panels being fitted on a roof" },
-  { src: "/photos/solar-2.jpg", alt: "Rooftop solar installation" },
+  { src: `${base}photos/panel.jpg`, alt: "Electrician testing connections inside a distribution board" },
+  { src: `${base}photos/cabinet.jpg`, alt: "Work inside an open electrical cabinet" },
+  { src: `${base}photos/solar.jpg`, alt: "Solar panels being fitted on a roof" },
+  { src: `${base}photos/solar-2.jpg`, alt: "Rooftop solar installation" },
 ];
 
 export const reviews = [

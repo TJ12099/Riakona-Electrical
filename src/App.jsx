@@ -16,6 +16,7 @@ import {
 
 const EMERGENCY = "Urgent 24/7 Emergency";
 const PLANNED = "Scheduled Quote / Project";
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
 
 function Header() {
   const [open, setOpen] = useState(false);
@@ -50,7 +51,7 @@ function Header() {
         <div className="mx-auto max-w-6xl px-6 sm:px-8">
           <div className="relative flex h-14 items-center">
             <a href="#top" className="flex items-center gap-2.5">
-              <img src="/logo.png" alt="" className="h-9 w-9 object-contain" />
+              <img src={asset("logo.png")} alt="" className="h-9 w-9 object-contain" />
               <span>
                 <span className="block font-display text-base font-extrabold leading-none tracking-tight text-navy">
                   RIAKONA
@@ -115,7 +116,7 @@ function Hero() {
   return (
     <section id="top" className="hero-grid relative overflow-hidden pb-24 pt-10 text-navy sm:pb-36 sm:pt-28 lg:pt-32">
       <img
-        src="/photos/cabinet.jpg"
+        src={asset("photos/cabinet.jpg")}
         alt=""
         className="pointer-events-none absolute inset-y-0 right-0 hidden h-full w-[62%] object-cover object-center lg:block"
         style={{
@@ -834,7 +835,7 @@ function Footer() {
         <div>
           <a href="#top" className="inline-flex items-center gap-3">
             <span className="keep-light flex h-14 w-14 items-center justify-center rounded-full bg-white">
-              <img src="/logo.png" alt="" className="h-10 w-10 object-contain" />
+              <img src={asset("logo.png")} alt="" className="h-10 w-10 object-contain" />
             </span>
             <span className="font-display text-2xl font-extrabold tracking-tight">RIAKONA</span>
           </a>
